@@ -96,3 +96,10 @@ Edit config.yml with new settings and then restart the server for them to take e
 | `max-zone-size`          | int  | The maximum number of blocks a zone can contain | 500           |
 | `max-num-farms`          | int  | The maximum number of farms a player can own    | 50            |
 | `farm-autosave-interval` | int  | How often to autosave farms to disk (seconds)   | 43200         |
+
+
+## Paper 1.21.1 port (Lakuna-2901 fork, 1.2.1-lakuna.1)
+
+Ported to Paper 1.21.1 / Java 21 (api-version '1.21'). Build converted from
+Gradle to Maven (pom.xml is the canonical build; Gradle files kept for reference).
+No Java code changes were needed. License (MIT) unchanged, bundled in the jar.
